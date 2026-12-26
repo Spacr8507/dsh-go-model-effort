@@ -1,0 +1,5 @@
+# dsh-go 插件行：把本包装进 profile。
+# 模型列表和档位都从引擎的 modelCatalog 读取，这里不需要配置。
+- insert:
+    - id: dsh-go-model-effort
+      name: dsh-go-model-effort
